@@ -7,6 +7,11 @@
 Component](https://www.frontendmentor.io/challenges/results-summary-component-CE_K6s0maV)
 > do Frontend Mentor. Nível: **Newbie** · Stack: **HTML5 · CSS3**
 ---
+### Screenshot
+
+![Blog Preview Card Solution](preview.jpg)
+
+---
 ## ■ Demo ao vivo
 **[■ Acesse aqui](https://danilo-guimaraes.github.io/frontend-mentor-results-summary/)**
 ---
